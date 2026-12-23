@@ -3,7 +3,7 @@
 
 package:
   name: r-rmatio
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 2b0b3b8fbba248a09b401fee64165234bc640011b16b35ad5a5ac1b5c3818018
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
